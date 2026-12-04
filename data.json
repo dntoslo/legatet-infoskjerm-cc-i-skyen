@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-03T13:23:00+01:00",
+ "hentet": "2026-12-04T06:27:29+01:00",
  "kilde": "https://ut.no",
  "omrader": [
   "Jotunheimen",
@@ -1945,7 +1945,7 @@
    "lat": 61.8092,
    "serviceLevel": "STAFFED",
    "senger": 86,
-   "oppdatertUtno": "2026-11-30T09:54:34.182Z",
+   "oppdatertUtno": "2026-12-03T14:08:25.084Z",
    "perioder": [
     {
      "niva": "STAFFED",
@@ -2215,6 +2215,54 @@
      "niva": "CLOSED",
      "senger": 0,
      "fra": "2026-09-13",
+     "til": "2027-02-05",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "STAFFED",
+     "senger": 86,
+     "fra": "2027-02-05",
+     "til": "2027-02-07",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "CLOSED",
+     "senger": 0,
+     "fra": "2027-02-07",
+     "til": "2027-02-12",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "STAFFED",
+     "senger": 86,
+     "fra": "2027-02-12",
+     "til": "2027-02-14",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "CLOSED",
+     "senger": 0,
+     "fra": "2027-02-14",
+     "til": "2027-02-19",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "STAFFED",
+     "senger": 86,
+     "fra": "2027-02-19",
+     "til": "2027-02-21",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "CLOSED",
+     "senger": 0,
+     "fra": "2027-02-21",
      "til": "2027-02-26",
      "heleAaret": false,
      "noekkel": null
@@ -5366,7 +5414,7 @@
    "lat": 62.3506,
    "serviceLevel": "SELF_SERVICE",
    "senger": 21,
-   "oppdatertUtno": "2026-10-31T10:56:58.384Z",
+   "oppdatertUtno": "2026-12-03T15:13:06.028Z",
    "perioder": [
     {
      "niva": "SELF_SERVICE",
@@ -5957,7 +6005,7 @@
    "lat": 59.7916,
    "serviceLevel": "NO_SERVICE",
    "senger": 14,
-   "oppdatertUtno": "2026-11-29T13:07:39.181Z",
+   "oppdatertUtno": "2026-12-03T20:21:25.581Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6003,7 +6051,7 @@
    "lat": 59.8153,
    "serviceLevel": "NO_SERVICE",
    "senger": 17,
-   "oppdatertUtno": "2026-11-07T09:29:02.996Z",
+   "oppdatertUtno": "2026-12-03T15:14:38.358Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6610,7 +6658,7 @@
    "lat": 60.0245,
    "serviceLevel": "NO_SERVICE",
    "senger": 2,
-   "oppdatertUtno": "2026-12-03T08:49:58.778Z",
+   "oppdatertUtno": "2026-12-03T21:59:56.891Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
