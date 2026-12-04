@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-04T06:27:29+01:00",
+ "hentet": "2026-12-04T19:51:03+01:00",
  "kilde": "https://ut.no",
  "omrader": [
   "Jotunheimen",
@@ -2360,7 +2360,7 @@
    "lat": 61.2426,
    "serviceLevel": "STAFFED",
    "senger": 51,
-   "oppdatertUtno": "2026-12-03T12:18:00.200Z",
+   "oppdatertUtno": "2026-12-04T11:56:09.130Z",
    "perioder": [
     {
      "niva": "SELF_SERVICE",
@@ -2581,7 +2581,7 @@
    "lat": 60.0361,
    "serviceLevel": "STAFFED",
    "senger": 54,
-   "oppdatertUtno": "2026-11-28T20:13:31.639Z",
+   "oppdatertUtno": "2026-12-04T14:47:57.401Z",
    "perioder": [
     {
      "niva": "STAFFED",
@@ -2604,7 +2604,7 @@
    "lat": 59.9481,
    "serviceLevel": "STAFFED",
    "senger": 48,
-   "oppdatertUtno": "2026-11-25T12:50:43.318Z",
+   "oppdatertUtno": "2026-12-04T11:20:05.218Z",
    "perioder": [
     {
      "niva": "STAFFED",
@@ -4898,7 +4898,7 @@
    "lat": 61.2452,
    "serviceLevel": "SELF_SERVICE",
    "senger": 10,
-   "oppdatertUtno": "2026-10-27T14:13:44.327Z",
+   "oppdatertUtno": "2026-12-04T11:52:20.397Z",
    "perioder": [
     {
      "niva": "CLOSED",
@@ -4943,7 +4943,7 @@
     {
      "niva": "SELF_SERVICE",
      "senger": 10,
-     "fra": "2026-11-02",
+     "fra": "2026-11-01",
      "til": "2027-03-12",
      "heleAaret": false,
      "noekkel": "dnt"
@@ -6258,7 +6258,7 @@
    "lat": 59.9503,
    "serviceLevel": "NO_SERVICE",
    "senger": 20,
-   "oppdatertUtno": "2026-09-27T16:20:47.409Z",
+   "oppdatertUtno": "2026-12-04T11:23:30.795Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
