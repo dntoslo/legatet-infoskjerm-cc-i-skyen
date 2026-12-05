@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-04T20:29:36+01:00",
+ "hentet": "2026-12-05T14:37:50+01:00",
  "kilde": "https://ut.no",
  "omrader": [
   "Jotunheimen",
@@ -6419,7 +6419,7 @@
    "lat": 60.1476,
    "serviceLevel": "NO_SERVICE",
    "senger": 14,
-   "oppdatertUtno": "2026-11-16T21:18:13.517Z",
+   "oppdatertUtno": "2026-12-05T09:13:45.755Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6842,7 +6842,7 @@
    "lat": 59.7862,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-11-24T09:10:44.415Z",
+   "oppdatertUtno": "2026-12-05T08:32:12.665Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
