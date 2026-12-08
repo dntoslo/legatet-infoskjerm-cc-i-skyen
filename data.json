@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-07T18:21:04+01:00",
+ "hentet": "2026-12-08T16:47:32+01:00",
  "kilde": "https://ut.no",
  "omrader": [
   "Jotunheimen",
@@ -6005,7 +6005,7 @@
    "lat": 59.7916,
    "serviceLevel": "NO_SERVICE",
    "senger": 14,
-   "oppdatertUtno": "2026-12-07T15:50:49.065Z",
+   "oppdatertUtno": "2026-12-08T14:05:04.190Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6028,7 +6028,7 @@
    "lat": 60.1512,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-12-02T12:24:56.890Z",
+   "oppdatertUtno": "2026-12-08T09:18:01.845Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6051,7 +6051,7 @@
    "lat": 59.8153,
    "serviceLevel": "NO_SERVICE",
    "senger": 17,
-   "oppdatertUtno": "2026-12-03T15:14:38.358Z",
+   "oppdatertUtno": "2026-12-08T14:02:19.063Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6074,7 +6074,7 @@
    "lat": 60.0322,
    "serviceLevel": "NO_SERVICE",
    "senger": 2,
-   "oppdatertUtno": "2026-11-14T09:13:54.538Z",
+   "oppdatertUtno": "2026-12-08T08:56:25.703Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6189,7 +6189,7 @@
    "lat": 59.872,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-11-28T11:40:11.786Z",
+   "oppdatertUtno": "2026-12-08T14:04:10.005Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6212,7 +6212,7 @@
    "lat": 60.0247,
    "serviceLevel": "NO_SERVICE",
    "senger": 14,
-   "oppdatertUtno": "2026-12-03T08:45:33.593Z",
+   "oppdatertUtno": "2026-12-08T09:10:30.621Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6235,7 +6235,7 @@
    "lat": 59.9782,
    "serviceLevel": "NO_SERVICE",
    "senger": 10,
-   "oppdatertUtno": "2026-12-05T20:59:57.646Z",
+   "oppdatertUtno": "2026-12-08T09:05:55.525Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6281,7 +6281,7 @@
    "lat": 59.8836,
    "serviceLevel": "NO_SERVICE",
    "senger": 13,
-   "oppdatertUtno": "2026-11-12T12:50:32.675Z",
+   "oppdatertUtno": "2026-12-08T14:05:43.315Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6304,7 +6304,7 @@
    "lat": 59.8836,
    "serviceLevel": "NO_SERVICE",
    "senger": 28,
-   "oppdatertUtno": "2026-11-27T22:33:42.214Z",
+   "oppdatertUtno": "2026-12-08T14:05:23.783Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6327,7 +6327,7 @@
    "lat": 59.8709,
    "serviceLevel": "NO_SERVICE",
    "senger": 9,
-   "oppdatertUtno": "2026-12-06T12:46:07.854Z",
+   "oppdatertUtno": "2026-12-08T08:53:26.363Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6350,7 +6350,7 @@
    "lat": 59.8459,
    "serviceLevel": "NO_SERVICE",
    "senger": 8,
-   "oppdatertUtno": "2026-12-06T13:14:44.799Z",
+   "oppdatertUtno": "2026-12-08T08:52:49.361Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6373,7 +6373,7 @@
    "lat": 59.8892,
    "serviceLevel": "NO_SERVICE",
    "senger": 8,
-   "oppdatertUtno": "2026-12-07T13:24:08.353Z",
+   "oppdatertUtno": "2026-12-08T09:23:58.226Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6396,7 +6396,7 @@
    "lat": 60.0202,
    "serviceLevel": "NO_SERVICE",
    "senger": 8,
-   "oppdatertUtno": "2026-12-07T13:22:16.858Z",
+   "oppdatertUtno": "2026-12-08T08:55:02.217Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6419,7 +6419,7 @@
    "lat": 60.1476,
    "serviceLevel": "NO_SERVICE",
    "senger": 14,
-   "oppdatertUtno": "2026-12-05T09:13:45.755Z",
+   "oppdatertUtno": "2026-12-08T08:59:15.396Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6520,7 +6520,7 @@
    "lat": 60.0513,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-12-07T09:26:30.941Z",
+   "oppdatertUtno": "2026-12-08T09:01:40.242Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6543,7 +6543,7 @@
    "lat": 59.9721,
    "serviceLevel": "NO_SERVICE",
    "senger": 30,
-   "oppdatertUtno": "2026-11-30T10:25:43.453Z",
+   "oppdatertUtno": "2026-12-08T08:55:29.965Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6566,7 +6566,7 @@
    "lat": 60.0326,
    "serviceLevel": "NO_SERVICE",
    "senger": 9,
-   "oppdatertUtno": "2026-11-28T07:49:23.735Z",
+   "oppdatertUtno": "2026-12-08T08:56:04.582Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6589,7 +6589,7 @@
    "lat": 60.0243,
    "serviceLevel": "NO_SERVICE",
    "senger": 2,
-   "oppdatertUtno": "2026-11-23T08:06:50.186Z",
+   "oppdatertUtno": "2026-12-08T09:09:19.397Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6612,7 +6612,7 @@
    "lat": 60.0242,
    "serviceLevel": "NO_SERVICE",
    "senger": 16,
-   "oppdatertUtno": "2026-12-03T08:50:23.036Z",
+   "oppdatertUtno": "2026-12-08T09:06:56.833Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6635,7 +6635,7 @@
    "lat": 60.0555,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-11-27T20:54:26.963Z",
+   "oppdatertUtno": "2026-12-08T08:57:09.159Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6658,7 +6658,7 @@
    "lat": 60.0245,
    "serviceLevel": "NO_SERVICE",
    "senger": 2,
-   "oppdatertUtno": "2026-12-03T21:59:56.891Z",
+   "oppdatertUtno": "2026-12-08T09:10:01.618Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6681,7 +6681,7 @@
    "lat": 59.8499,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-11-29T12:19:48.696Z",
+   "oppdatertUtno": "2026-12-08T14:01:01.876Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6704,7 +6704,7 @@
    "lat": 60.2362,
    "serviceLevel": "NO_SERVICE",
    "senger": 10,
-   "oppdatertUtno": "2026-11-01T12:57:49.424Z",
+   "oppdatertUtno": "2026-12-08T09:16:31.611Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6727,7 +6727,7 @@
    "lat": 60.2068,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-09-28T07:36:23.582Z",
+   "oppdatertUtno": "2026-12-08T08:58:41.276Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6750,7 +6750,7 @@
    "lat": 60.1691,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-10-18T05:57:54.880Z",
+   "oppdatertUtno": "2026-12-08T08:57:46.947Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6842,7 +6842,7 @@
    "lat": 59.7862,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-12-07T12:10:24.347Z",
+   "oppdatertUtno": "2026-12-08T08:52:27.744Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6865,7 +6865,7 @@
    "lat": 60.2622,
    "serviceLevel": "NO_SERVICE",
    "senger": 8,
-   "oppdatertUtno": "2026-10-31T08:54:21.436Z",
+   "oppdatertUtno": "2026-12-08T09:15:28.836Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6911,7 +6911,7 @@
    "lat": 60.0898,
    "serviceLevel": "NO_SERVICE",
    "senger": 10,
-   "oppdatertUtno": "2026-12-06T14:29:02.093Z",
+   "oppdatertUtno": "2026-12-08T09:23:12.295Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6934,7 +6934,7 @@
    "lat": 59.8503,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-11-29T12:18:35.917Z",
+   "oppdatertUtno": "2026-12-08T14:00:05.083Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6957,7 +6957,7 @@
    "lat": 60.0513,
    "serviceLevel": "NO_SERVICE",
    "senger": 8,
-   "oppdatertUtno": "2026-12-07T16:36:34.461Z",
+   "oppdatertUtno": "2026-12-08T09:02:11.140Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6980,7 +6980,7 @@
    "lat": 59.9194,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-11-12T13:21:58.405Z",
+   "oppdatertUtno": "2026-12-08T08:54:05.458Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -7003,7 +7003,7 @@
    "lat": 59.9193,
    "serviceLevel": "NO_SERVICE",
    "senger": 8,
-   "oppdatertUtno": "2026-11-15T13:24:24.898Z",
+   "oppdatertUtno": "2026-12-08T08:53:46.918Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -7026,7 +7026,7 @@
    "lat": 59.9195,
    "serviceLevel": "NO_SERVICE",
    "senger": 3,
-   "oppdatertUtno": "2026-11-12T13:21:57.969Z",
+   "oppdatertUtno": "2026-12-08T08:54:24.049Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -7095,7 +7095,7 @@
    "lat": 60.2998,
    "serviceLevel": "NO_SERVICE",
    "senger": 9,
-   "oppdatertUtno": "2026-11-13T15:42:47.193Z",
+   "oppdatertUtno": "2026-12-08T09:12:20.778Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -7118,7 +7118,7 @@
    "lat": 60.2997,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-11-13T15:43:43.994Z",
+   "oppdatertUtno": "2026-12-08T09:13:09.620Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -7141,7 +7141,7 @@
    "lat": 59.8094,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-11-23T08:28:58.291Z",
+   "oppdatertUtno": "2026-12-08T08:51:54.060Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -7164,7 +7164,7 @@
    "lat": 59.7985,
    "serviceLevel": "NO_SERVICE",
    "senger": 8,
-   "oppdatertUtno": "2026-10-19T08:02:57.284Z",
+   "oppdatertUtno": "2026-12-08T13:59:25.996Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
