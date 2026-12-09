@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-08T16:47:32+01:00",
+ "hentet": "2026-12-09T19:15:29+01:00",
  "kilde": "https://ut.no",
  "omrader": [
   "Jotunheimen",
@@ -987,7 +987,7 @@
    "lat": 60.0936,
    "serviceLevel": "STAFFED",
    "senger": 52,
-   "oppdatertUtno": "2026-11-30T06:40:45.638Z",
+   "oppdatertUtno": "2026-12-09T11:48:50.471Z",
    "perioder": [
     {
      "niva": "CLOSED",
@@ -1049,14 +1049,14 @@
      "niva": "CLOSED",
      "senger": 0,
      "fra": "2026-10-15",
-     "til": "2027-03-01",
+     "til": "2027-03-12",
      "heleAaret": false,
      "noekkel": null
     },
     {
      "niva": "SELF_SERVICE",
      "senger": 8,
-     "fra": "2027-03-01",
+     "fra": "2027-03-12",
      "til": "2027-03-17",
      "heleAaret": false,
      "noekkel": "dnt"
@@ -1114,7 +1114,7 @@
    "lat": 60.1839,
    "serviceLevel": "STAFFED",
    "senger": 80,
-   "oppdatertUtno": "2026-11-16T09:50:15.855Z",
+   "oppdatertUtno": "2026-12-09T11:50:50.328Z",
    "perioder": [
     {
      "niva": "CLOSED",
@@ -1168,38 +1168,22 @@
      "niva": "CLOSED",
      "senger": 0,
      "fra": "2026-10-15",
-     "til": "2027-03-01",
+     "til": "2027-03-12",
      "heleAaret": false,
      "noekkel": null
     },
     {
-     "niva": "SELF_SERVICE",
-     "senger": 32,
-     "fra": "2027-03-01",
-     "til": "2027-03-05",
-     "heleAaret": false,
-     "noekkel": "dnt"
-    },
-    {
      "niva": "STAFFED",
      "senger": 80,
-     "fra": "2027-03-05",
+     "fra": "2027-03-12",
      "til": "2027-04-04",
      "heleAaret": false,
      "noekkel": null
     },
     {
-     "niva": "SELF_SERVICE",
-     "senger": 32,
-     "fra": "2027-04-04",
-     "til": "2027-05-01",
-     "heleAaret": false,
-     "noekkel": "dnt"
-    },
-    {
      "niva": "CLOSED",
      "senger": 0,
-     "fra": "2027-05-01",
+     "fra": "2027-04-04",
      "til": "2027-06-25",
      "heleAaret": false,
      "noekkel": null
@@ -1241,7 +1225,7 @@
    "lat": 60.8285,
    "serviceLevel": "STAFFED",
    "senger": 117,
-   "oppdatertUtno": "2026-12-01T18:08:40.190Z",
+   "oppdatertUtno": "2026-12-09T09:21:48.999Z",
    "perioder": [
     {
      "niva": "STAFFED",
@@ -3124,7 +3108,7 @@
    "lat": 60.4267,
    "serviceLevel": "SELF_SERVICE",
    "senger": 48,
-   "oppdatertUtno": "2026-11-09T11:25:43.325Z",
+   "oppdatertUtno": "2026-12-09T11:45:54.244Z",
    "perioder": [
     {
      "niva": "SELF_SERVICE",
@@ -3154,14 +3138,14 @@
      "niva": "CLOSED",
      "senger": 0,
      "fra": "2026-10-15",
-     "til": "2027-03-15",
+     "til": "2027-03-01",
      "heleAaret": false,
      "noekkel": null
     },
     {
      "niva": "SELF_SERVICE",
      "senger": 48,
-     "fra": "2027-03-15",
+     "fra": "2027-03-01",
      "til": "2027-10-15",
      "heleAaret": false,
      "noekkel": "dnt"
@@ -3187,7 +3171,7 @@
    "lat": 60.1445,
    "serviceLevel": "SELF_SERVICE",
    "senger": 16,
-   "oppdatertUtno": "2026-10-29T18:27:25.674Z",
+   "oppdatertUtno": "2026-12-09T11:50:39.762Z",
    "perioder": [
     {
      "niva": "SELF_SERVICE",
@@ -3233,6 +3217,22 @@
      "niva": "CLOSED",
      "senger": 0,
      "fra": "2026-10-15",
+     "til": "2027-03-12",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "SELF_SERVICE",
+     "senger": 16,
+     "fra": "2027-03-12",
+     "til": "2027-04-04",
+     "heleAaret": false,
+     "noekkel": "dnt"
+    },
+    {
+     "niva": "CLOSED",
+     "senger": 0,
+     "fra": "2027-04-04",
      "til": "2027-06-25",
      "heleAaret": false,
      "noekkel": null
@@ -3244,14 +3244,6 @@
      "til": "2027-10-15",
      "heleAaret": false,
      "noekkel": "dnt"
-    },
-    {
-     "niva": "CLOSED",
-     "senger": 0,
-     "fra": "2027-10-15",
-     "til": "2028-03-01",
-     "heleAaret": false,
-     "noekkel": null
     }
    ]
   },
@@ -6281,7 +6273,7 @@
    "lat": 59.8836,
    "serviceLevel": "NO_SERVICE",
    "senger": 13,
-   "oppdatertUtno": "2026-12-08T14:05:43.315Z",
+   "oppdatertUtno": "2026-12-09T14:09:54.902Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6304,7 +6296,7 @@
    "lat": 59.8836,
    "serviceLevel": "NO_SERVICE",
    "senger": 28,
-   "oppdatertUtno": "2026-12-08T14:05:23.783Z",
+   "oppdatertUtno": "2026-12-09T14:10:02.112Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6819,7 +6811,7 @@
    "lat": 60.0517,
    "serviceLevel": "NO_SERVICE",
    "senger": 8,
-   "oppdatertUtno": "2026-11-22T20:53:15.849Z",
+   "oppdatertUtno": "2026-12-09T08:54:33.781Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
@@ -6934,7 +6926,7 @@
    "lat": 59.8503,
    "serviceLevel": "NO_SERVICE",
    "senger": 4,
-   "oppdatertUtno": "2026-12-08T14:00:05.083Z",
+   "oppdatertUtno": "2026-12-09T10:05:38.294Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
