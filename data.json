@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-10T21:00:21+01:00",
+ "hentet": "2026-12-11T22:14:08+01:00",
  "kilde": "https://ut.no",
  "omrader": [
   "Jotunheimen",
@@ -1929,7 +1929,7 @@
    "lat": 61.8092,
    "serviceLevel": "STAFFED",
    "senger": 86,
-   "oppdatertUtno": "2026-12-03T14:08:25.084Z",
+   "oppdatertUtno": "2026-12-11T13:23:33.833Z",
    "perioder": [
     {
      "niva": "STAFFED",
@@ -2199,14 +2199,14 @@
      "niva": "CLOSED",
      "senger": 0,
      "fra": "2026-09-13",
-     "til": "2027-02-05",
+     "til": "2027-02-04",
      "heleAaret": false,
      "noekkel": null
     },
     {
      "niva": "STAFFED",
      "senger": 86,
-     "fra": "2027-02-05",
+     "fra": "2027-02-04",
      "til": "2027-02-07",
      "heleAaret": false,
      "noekkel": null
@@ -2215,14 +2215,14 @@
      "niva": "CLOSED",
      "senger": 0,
      "fra": "2027-02-07",
-     "til": "2027-02-12",
+     "til": "2027-02-11",
      "heleAaret": false,
      "noekkel": null
     },
     {
      "niva": "STAFFED",
      "senger": 86,
-     "fra": "2027-02-12",
+     "fra": "2027-02-11",
      "til": "2027-02-14",
      "heleAaret": false,
      "noekkel": null
@@ -2231,14 +2231,14 @@
      "niva": "CLOSED",
      "senger": 0,
      "fra": "2027-02-14",
-     "til": "2027-02-19",
+     "til": "2027-02-18",
      "heleAaret": false,
      "noekkel": null
     },
     {
      "niva": "STAFFED",
      "senger": 86,
-     "fra": "2027-02-19",
+     "fra": "2027-02-18",
      "til": "2027-02-21",
      "heleAaret": false,
      "noekkel": null
@@ -2247,14 +2247,14 @@
      "niva": "CLOSED",
      "senger": 0,
      "fra": "2027-02-21",
-     "til": "2027-02-26",
+     "til": "2027-02-25",
      "heleAaret": false,
      "noekkel": null
     },
     {
      "niva": "STAFFED",
      "senger": 86,
-     "fra": "2027-02-26",
+     "fra": "2027-02-25",
      "til": "2027-02-28",
      "heleAaret": false,
      "noekkel": null
@@ -2263,14 +2263,14 @@
      "niva": "CLOSED",
      "senger": 0,
      "fra": "2027-03-01",
-     "til": "2027-03-05",
+     "til": "2027-03-04",
      "heleAaret": false,
      "noekkel": null
     },
     {
      "niva": "STAFFED",
      "senger": 86,
-     "fra": "2027-03-05",
+     "fra": "2027-03-04",
      "til": "2027-03-07",
      "heleAaret": false,
      "noekkel": null
@@ -2278,15 +2278,15 @@
     {
      "niva": "CLOSED",
      "senger": 0,
-     "fra": "2027-03-08",
-     "til": "2027-03-12",
+     "fra": "2027-03-07",
+     "til": "2027-03-11",
      "heleAaret": false,
      "noekkel": null
     },
     {
      "niva": "STAFFED",
      "senger": 86,
-     "fra": "2027-03-12",
+     "fra": "2027-03-11",
      "til": "2027-03-14",
      "heleAaret": false,
      "noekkel": null
@@ -2294,23 +2294,95 @@
     {
      "niva": "CLOSED",
      "senger": 0,
-     "fra": "2027-03-15",
-     "til": "2027-03-19",
+     "fra": "2027-03-14",
+     "til": "2027-03-18",
      "heleAaret": false,
      "noekkel": null
     },
     {
      "niva": "STAFFED",
      "senger": 86,
-     "fra": "2027-03-19",
+     "fra": "2027-03-18",
      "til": "2027-03-29",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "STAFFED",
+     "senger": 86,
+     "fra": "2027-04-01",
+     "til": "2027-04-04",
      "heleAaret": false,
      "noekkel": null
     },
     {
      "niva": "CLOSED",
      "senger": 0,
-     "fra": "2027-03-29",
+     "fra": "2027-04-04",
+     "til": "2027-04-08",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "STAFFED",
+     "senger": 86,
+     "fra": "2027-04-08",
+     "til": "2027-04-11",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "CLOSED",
+     "senger": 0,
+     "fra": "2027-04-11",
+     "til": "2027-04-15",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "STAFFED",
+     "senger": 86,
+     "fra": "2027-04-15",
+     "til": "2027-04-18",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "CLOSED",
+     "senger": 0,
+     "fra": "2027-04-18",
+     "til": "2027-04-22",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "STAFFED",
+     "senger": 86,
+     "fra": "2027-04-22",
+     "til": "2027-04-25",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "CLOSED",
+     "senger": 0,
+     "fra": "2027-04-25",
+     "til": "2027-04-29",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "STAFFED",
+     "senger": 86,
+     "fra": "2027-04-29",
+     "til": "2027-05-02",
+     "heleAaret": false,
+     "noekkel": null
+    },
+    {
+     "niva": "CLOSED",
+     "senger": 0,
+     "fra": "2027-05-02",
      "til": "2027-06-25",
      "heleAaret": false,
      "noekkel": null
@@ -2588,7 +2660,7 @@
    "lat": 59.9481,
    "serviceLevel": "STAFFED",
    "senger": 48,
-   "oppdatertUtno": "2026-12-06T13:28:25.052Z",
+   "oppdatertUtno": "2026-12-11T11:20:31.311Z",
    "perioder": [
     {
      "niva": "STAFFED",
@@ -6903,7 +6975,7 @@
    "lat": 60.0898,
    "serviceLevel": "NO_SERVICE",
    "senger": 10,
-   "oppdatertUtno": "2026-12-08T09:23:12.295Z",
+   "oppdatertUtno": "2026-12-11T10:48:11.398Z",
    "perioder": [
     {
      "niva": "NO_SERVICE",
